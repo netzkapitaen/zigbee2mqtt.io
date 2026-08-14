@@ -1,0 +1,11 @@
+{
+  "name": "zigbee2mqtt.io docs",
+  "install": "bash -c 'export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; nvm install && nvm alias default \"$(cat .nvmrc)\"; nvm use; npm ci'",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "bash -c 'export NVM_DIR=\"$HOME/.nvm\"; . \"$NVM_DIR/nvm.sh\"; nvm use; npm run dev'"
+    }
+  ],
+  "ports": [8080]
+}
